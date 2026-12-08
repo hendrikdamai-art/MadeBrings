@@ -17,7 +17,7 @@ export function SiteShell({
     <LocaleProvider initialLocale={initialLocale}>
       <AgeGate />
       <SiteHeader />
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 pb-20 sm:pb-8">{children}</main>
       <SiteFooter />
       <WhatsappFab />
     </LocaleProvider>

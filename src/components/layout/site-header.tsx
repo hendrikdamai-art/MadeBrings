@@ -44,7 +44,7 @@ export function SiteHeader() {
         </div>
       </div>
       <div className="border-b border-primary/15 bg-[#f3e1c7]/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
+        <div className="mx-auto flex max-w-6xl items-center gap-2 overflow-hidden px-4 py-3 sm:gap-3">
           <Button
             type="button"
             variant="ghost"
@@ -56,16 +56,16 @@ export function SiteHeader() {
             <Menu />
           </Button>
 
-          <LocaleLink href="/" className="flex items-center gap-3">
+          <LocaleLink href="/" className="flex min-w-0 items-center gap-2 sm:gap-3">
             <Image
               src="/logo.png"
               alt="MadeBrings logo"
               width={56}
               height={56}
-              className="size-12 rounded-full sm:size-14"
+              className="size-10 shrink-0 rounded-full sm:size-14"
               priority
             />
-            <span className="font-heading text-3xl tracking-[0.12em] text-primary sm:text-4xl">
+            <span className="truncate font-heading text-2xl tracking-[0.12em] text-primary sm:text-4xl">
               MADEBRINGS
             </span>
           </LocaleLink>
@@ -86,11 +86,18 @@ export function SiteHeader() {
             <LanguageSwitch />
             <Button
               nativeButton={false}
-              render={<a href={orderHref} target="_blank" rel="noopener noreferrer" />}
-              className={cn("h-9 rounded-full", whatsappButtonClass)}
+              render={
+                <a
+                  href={orderHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={t("orderNow")}
+                />
+              }
+              className={cn("h-9 shrink-0 rounded-full px-3 sm:px-4", whatsappButtonClass)}
             >
               <WhatsAppIcon data-icon="inline-start" className="size-4" />
-              {t("orderNow")}
+              <span className="hidden sm:inline">{t("orderNow")}</span>
             </Button>
           </div>
         </div>
