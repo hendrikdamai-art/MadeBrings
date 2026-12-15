@@ -100,6 +100,7 @@ Checkout is already a separate adapter. Replacing WhatsApp with another payment 
 - `/blog/ice-delivery-bali`
 - `/blog/bintang-delivery-bali`
 - `/blog/smirnoff-ice-delivery-bali`
+- `/blog/mixer-delivery-bali` cola, tonic, and ice for villa bars
 - `/compare/bali-alcohol-delivery` neighborhood shop vs 24/7 (methodology)
 - `/press` media kit
 - `/blog/bali-holiday-guide-badung`

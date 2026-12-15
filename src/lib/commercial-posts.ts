@@ -1002,6 +1002,123 @@ export const commercialPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "mixer-delivery-bali",
+    intent: "commercial",
+    query: "mixer delivery Bali",
+    bookingHref: "/",
+    priceProductIds: [
+      "coca-cola-original-250",
+      "coca-cola-original-box",
+      "sprite-250",
+      "schweppes-tonic-250",
+      "red-bull-can",
+      "limes-x3",
+      "ice-bag-4kg",
+    ],
+    inclusions: [
+      "Listed cola, Sprite, tonic, ginger ale, Red Bull, and limes from the Abianbase mixer shelf",
+      "Mixer can boxes at the same neighborhood rate as the singles",
+      "Ice bags in the same WhatsApp run so the cans stay cold",
+      "Delivery to Canggu, Seminyak, Kuta, Ubud, and Tanah Lot after Made confirms the pin",
+      "Cash or bank transfer; 21+ if alcohol is on the same order",
+    ],
+    answer:
+      "MadeBrings delivers mixers with the beer from a family shop in Abianbase, Badung, owned by Made Hendrik. People who search mixer delivery Bali, Coca-Cola delivery Canggu, or villa drinks delivery usually already have a bottle in the suitcase and need cola, tonic, Sprite, ginger ale, Red Bull, limes, and ice. Listed prices are Coca-Cola Original 250ml from Rp 9.000, Sprite 250ml from Rp 9.000, Schweppes tonic 250ml at Rp 12.000, Red Bull at Rp 25.000, three limes at Rp 12.000, mixer can boxes at Rp 200.000, and a 4kg ice bag at Rp 25.000. WhatsApp a villa pin in Canggu, Seminyak, Kuta, Ubud, or Tanah Lot plus cash or bank transfer. Stock is confirmed before a rider leaves. This is not a 24/7 warehouse. You must be 21 or older to add alcohol on the same run.",
+    faqs: [
+      {
+        question: "Do you deliver Coca-Cola and tonic to Canggu villas?",
+        answer:
+          "Yes. Coca-Cola Original 250ml is listed from Rp 9.000, tonic 250ml at Rp 12.000, and can boxes at Rp 200.000. Send the villa pin on WhatsApp with ice if you want the cans cold.",
+      },
+      {
+        question: "Can I order mixers without beer?",
+        answer:
+          "Yes. Mixers, water, ice, and snacks are on the shop. If the order is only soft drinks, we still confirm stock. Add beer or Ice in the same chat if you want alcohol — 21+.",
+      },
+      {
+        question: "What mixers should I add to a villa spirits bottle?",
+        answer:
+          "Cola or Coke Zero for rum or whisky, tonic and limes for gin, ginger ale for dark spirits, Red Bull if that is the table. Ice last so it does not melt in the box.",
+      },
+      {
+        question: "Are mixer prices beach-club prices?",
+        answer:
+          "No. These are neighborhood shelf prices from Abianbase. We do not invent a cheapest-in-Bali badge. Chat for stock; boxes move.",
+      },
+    ],
+    title: "Mixer delivery in Bali: cola, tonic, and ice for the villa bar",
+    description:
+      "Mixer delivery in Canggu and Bali from MadeBrings. Coca-Cola from Rp 9.000, tonic Rp 12.000, mixer boxes Rp 200.000, ice Rp 25.000. WhatsApp a villa pin. 21+ with alcohol.",
+    excerpt:
+      "Duty-free bottle, empty fridge? Order cola, tonic, Sprite, limes, and ice from MadeBrings in Abianbase — neighborhood mixer prices, same WhatsApp as the beer.",
+    keywords: [
+      "mixer delivery Bali",
+      "Coca-Cola delivery Canggu",
+      "tonic delivery Bali",
+      "villa mixer delivery",
+      "cola delivery Bali",
+      "Sprite delivery Canggu",
+      "Red Bull delivery Bali",
+      "villa drinks delivery Bali",
+    ],
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    readingMinutes: 5,
+    heroImage: cdnImage("photo-1551024709-8f23befc6f87"),
+    heroAlt: "Citrus and mixer cans on a table — the villa bar restock after a duty-free bottle",
+    sections: [
+      {
+        paragraphs: [
+          "Mixer delivery Bali is the query after a suitcase bottle meets an empty villa fridge. 24/7 catalogs bury cola under whisky. MadeBrings keeps Coca-Cola, Sprite, tonic, ginger ale, Red Bull, limes, and ice on a listed neighborhood shelf in Abianbase.",
+          "This page is the mixer-only booking note. The homepage still takes the WhatsApp order. Chat first so the cans are actually here.",
+        ],
+        link: {
+          href: "/",
+          label: "Book mixer delivery on the money page",
+        },
+      },
+      {
+        heading: "Listed mixer prices",
+        paragraphs: [
+          "Same numbers as the shop. A can box is the usual villa order. Singles are useful if you only need a round tonight.",
+        ],
+        list: [
+          "Coca-Cola Original 250ml — Rp 9.000",
+          "Sprite 250ml — Rp 9.000",
+          "Schweppes tonic 250ml — Rp 12.000",
+          "Red Bull — Rp 25.000",
+          "Limes × 3 — Rp 12.000",
+          "Mixer can box — Rp 200.000",
+          "4kg ice bag — Rp 25.000",
+        ],
+        link: {
+          href: "/shop/mixers",
+          label: "Open the mixer shelf",
+        },
+      },
+      {
+        heading: "How to restock a villa bar",
+        paragraphs: [
+          "Browse mixers, add ice, then tap Order now. Send the villa pin, the cans you want, and cash or bank transfer. If you also need Bintang or Smirnoff Ice, put them in the same chat so one rider can carry the run.",
+        ],
+        link: {
+          href: "/blog/beer-prices-bali",
+          label: "See listed beer prices if you are adding alcohol",
+        },
+      },
+      {
+        heading: "Canggu, Seminyak, or Kuta?",
+        paragraphs: [
+          "Mixers follow the same pins as the beer guides. Canggu and Seminyak are the usual tourist hops from Abianbase. Kuta is an arrival six-pack plus cola. Ubud and Tanah Lot are planned restocks.",
+        ],
+        link: {
+          href: "/blog/alcohol-delivery-canggu",
+          label: "Alcohol delivery in Canggu",
+        },
+      },
+    ],
+  },
 ];
 
 export function getCommercialPosts() {

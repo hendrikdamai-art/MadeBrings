@@ -45,7 +45,7 @@ export default async function CategoryPage({ params }: Props) {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
       <ShopBrowser products={products} activeCategory={category.slug} />
-      {category.id === "beer-cider" || category.id === "rtd" ? (
+      {category.id === "beer-cider" || category.id === "rtd" || category.id === "mixers" ? (
         <VillaHowTo locale={locale} path={category.href} />
       ) : null}
     </div>

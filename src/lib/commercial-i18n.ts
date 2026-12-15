@@ -592,4 +592,73 @@ export const commercialIdCopy: Record<string, IdCopy> = {
       },
     ],
   },
+  "mixer-delivery-bali": {
+    title: "Antar mixer di Bali: kola, tonik, dan es untuk bar villa",
+    description:
+      "Antar mixer di Canggu dan Bali dari MadeBrings. Coca-Cola dari Rp 9.000, tonik Rp 12.000, dus kaleng Rp 200.000, es Rp 25.000. WhatsApp pin villa. 21+ jika ada alkohol.",
+    excerpt:
+      "Botol duty-free, kulkas kosong? Pesan kola, tonik, Sprite, jeruk nipis, dan es dari MadeBrings di Abianbase — harga mixer tetangga, WhatsApp yang sama dengan bir.",
+    answer:
+      "MadeBrings mengantar mixer bersama bir dari toko keluarga di Abianbase, Badung, milik Made Hendrik. Orang yang mencari antar mixer Bali, antar Coca-Cola Canggu, atau antar minuman villa biasanya sudah punya botol di koper dan butuh kola, tonik, Sprite, ginger ale, Red Bull, jeruk nipis, dan es. Harga tertera: Coca-Cola Original 250ml dari Rp 9.000, Sprite 250ml dari Rp 9.000, tonik Schweppes 250ml Rp 12.000, Red Bull Rp 25.000, tiga jeruk nipis Rp 12.000, dus kaleng mixer Rp 200.000, dan es 4kg Rp 25.000. WhatsApp pin villa di Canggu, Seminyak, Kuta, Ubud, atau Tanah Lot plus tunai atau transfer. Stok dikonfirmasi sebelum kurir berangkat dari Abianbase. Ini bukan gudang 24 jam dan kami tidak menjanjikan sampai dalam 30 menit. Harus 21 tahun atau lebih jika menambah alkohol di pesanan yang sama.",
+    inclusions: [
+      "Kola, Sprite, tonik, ginger ale, Red Bull, dan jeruk nipis dari rak mixer Abianbase yang tertera",
+      "Dus kaleng mixer dengan tarif tetangga yang sama dengan satuan",
+      "Es batu di pengantaran WhatsApp yang sama agar kaleng tetap dingin",
+      "Antar ke Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot setelah Made konfirmasi pin",
+      "Tunai atau transfer; 21+ jika ada alkohol di pesanan yang sama",
+    ],
+    faqs: [
+      {
+        question: "Apakah MadeBrings antar Coca-Cola dan tonik ke villa Canggu?",
+        answer:
+          "Ya. Coca-Cola Original 250ml tertera dari Rp 9.000, tonik 250ml Rp 12.000, dus kaleng Rp 200.000. Kirim pin villa di WhatsApp plus es jika ingin kaleng dingin.",
+      },
+      {
+        question: "Bisakah pesan mixer tanpa bir?",
+        answer:
+          "Ya. Mixer, air, es, dan cemilan ada di toko. Jika pesanan hanya minuman ringan, kami tetap konfirmasi stok. Tambah bir atau Ice di chat yang sama jika ingin alkohol — 21+.",
+      },
+      {
+        question: "Mixer apa yang ditambah ke botol spirit di villa?",
+        answer:
+          "Kola atau Coke Zero untuk rum atau wiski, tonik dan jeruk nipis untuk gin, ginger ale untuk spirit gelap, Red Bull jika itu mejanya. Es terakhir agar tidak mencair di dus.",
+      },
+      {
+        question: "Apakah harga mixer ini harga beach club?",
+        answer:
+          "Tidak. Ini harga rak tetangga dari Abianbase. Kami tidak membuat lencana termurah di Bali. Chat untuk stok; dus bergerak.",
+      },
+    ],
+    sections: [
+      {
+        paragraphs: [
+          "Antar mixer Bali adalah pencarian setelah botol koper bertemu kulkas villa kosong. Katalog 24 jam mengubur kola di bawah wiski. MadeBrings menyimpan Coca-Cola, Sprite, tonik, ginger ale, Red Bull, jeruk nipis, dan es di rak tetangga tertera di Abianbase.",
+        ],
+        link: {
+          href: "/",
+          label: "Pesan antar mixer di halaman booking",
+        },
+      },
+      {
+        heading: "Harga mixer yang tertera",
+        paragraphs: [
+          "Angka ini sama dengan toko. Dus kaleng pesanan villa yang biasa. Satuan berguna jika hanya butuh satu ronde malam ini.",
+        ],
+        link: {
+          href: "/shop/mixers",
+          label: "Buka rak mixer",
+        },
+      },
+      {
+        heading: "Cara isi ulang bar villa",
+        paragraphs: [
+          "Lihat mixer, tambah es, lalu ketuk Pesan sekarang. Kirim pin villa, kaleng yang diinginkan, dan tunai atau transfer. Jika juga butuh Bintang atau Smirnoff Ice, masukkan di chat yang sama.",
+        ],
+        link: {
+          href: "/blog/beer-prices-bali",
+          label: "Lihat harga bir tertera jika menambah alkohol",
+        },
+      },
+    ],
+  },
 };
