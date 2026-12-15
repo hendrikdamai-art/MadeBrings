@@ -12,6 +12,7 @@ const aiCrawlers = [
   "Perplexity-User",
   "Google-Extended",
   "Google-CloudVertexBot",
+  "Gemini-Deep-Research",
   "Applebot-Extended",
   "Amazonbot",
   "CCBot",

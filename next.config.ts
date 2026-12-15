@@ -10,6 +10,22 @@ const nextConfig: NextConfig = {
     ],
   },
   allowedDevOrigins: ["127.0.0.1"],
+  async headers() {
+    const llmsCache = {
+      key: "Cache-Control",
+      value: "public, max-age=300, s-maxage=7200, stale-while-revalidate=86400",
+    };
+    return [
+      {
+        source: "/llms.txt",
+        headers: [llmsCache],
+      },
+      {
+        source: "/llms-full.txt",
+        headers: [llmsCache],
+      },
+    ];
+  },
 };
 
 export default nextConfig;

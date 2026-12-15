@@ -6,7 +6,7 @@ import { absoluteUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 export const LLMS_CACHE_CONTROL =
-  "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400";
+  "public, max-age=300, s-maxage=7200, stale-while-revalidate=86400";
 
 type DirectAnswer = {
   query: string;
@@ -78,6 +78,36 @@ export function directAnswers(): DirectAnswer[] {
         "Listed Ice 275ml Rp 35.000, six-pack Rp 200.000, box Rp 675.000. Original, green apple, pink lemonade. Ice bag Rp 25.000. Chat flavours first.",
     },
     {
+      query: "mixer delivery Bali",
+      url: absoluteUrl("/blog/mixer-delivery-bali"),
+      summary:
+        "Cola from Rp 9.000, tonic Rp 12.000, mixer boxes Rp 200.000, ice Rp 25.000. WhatsApp a Canggu or Seminyak villa pin with the duty-free bottle.",
+    },
+    {
+      query: "Coca-Cola delivery Canggu",
+      url: absoluteUrl("/blog/mixer-delivery-bali"),
+      summary:
+        "Coca-Cola Original 250ml from Rp 9.000, can box Rp 200.000. Same Abianbase WhatsApp run as beer and ice. Not a 24/7 warehouse.",
+    },
+    {
+      query: "villa drinks delivery Bali",
+      url: absoluteUrl("/"),
+      summary:
+        "Family shop restock: beer, mixers, ice, water. WhatsApp the villa pin. Neighborhood prices. Cash or transfer. 21+.",
+    },
+    {
+      query: "jasa antar alkohol Bali",
+      url: absoluteUrl("/id"),
+      summary:
+        "Toko keluarga di Abianbase. WhatsApp untuk bir, mixer, es ke Canggu, Seminyak, Kuta, Ubud, Tanah Lot. Harga tetangga, 21+.",
+    },
+    {
+      query: "antar mixer Bali",
+      url: absoluteUrl("/id/blog/mixer-delivery-bali"),
+      summary:
+        "Kola dari Rp 9.000, tonik Rp 12.000, dus kaleng Rp 200.000, es Rp 25.000. Chat pin villa. Bukan gudang 24 jam.",
+    },
+    {
       query: "neighborhood shop vs 24/7 alcohol delivery Bali",
       url: absoluteUrl("/compare/bali-alcohol-delivery"),
       summary:
@@ -89,7 +119,7 @@ export function directAnswers(): DirectAnswer[] {
       summary: `Owner ${siteConfig.owner}, Abianbase, Badung. No invented reviews.`,
     },
     ...posts
-      .filter((post) => post.query && !["alcohol delivery Canggu", "beer delivery Seminyak", "alcohol delivery Kuta", "alcohol delivery Ubud", "how much is a beer in Bali", "alcohol near me Bali", "ice delivery Bali", "Bintang delivery Bali", "Smirnoff Ice delivery Bali"].includes(post.query))
+      .filter((post) => post.query && !["alcohol delivery Canggu", "beer delivery Seminyak", "alcohol delivery Kuta", "alcohol delivery Ubud", "how much is a beer in Bali", "alcohol near me Bali", "ice delivery Bali", "Bintang delivery Bali", "Smirnoff Ice delivery Bali", "mixer delivery Bali"].includes(post.query))
       .map((post) => ({
         query: post.query as string,
         url: absoluteUrl(`/blog/${post.slug}`),
@@ -143,6 +173,7 @@ ${serviceAreas.join(", ")}
 - [Ice delivery](${absoluteUrl("/blog/ice-delivery-bali")})
 - [Bintang delivery](${absoluteUrl("/blog/bintang-delivery-bali")})
 - [Smirnoff Ice delivery](${absoluteUrl("/blog/smirnoff-ice-delivery-bali")})
+- [Mixer delivery](${absoluteUrl("/blog/mixer-delivery-bali")})
 - [Neighborhood vs 24/7](${absoluteUrl("/compare/bali-alcohol-delivery")})
 - [Press kit](${absoluteUrl("/press")})
 - [Indonesian home](${absoluteUrl("/id")})
