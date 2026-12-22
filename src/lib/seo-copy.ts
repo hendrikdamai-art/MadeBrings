@@ -25,6 +25,10 @@ export const indonesianKeywords = [
   "antar Coca-Cola Canggu",
   "antar tonik villa",
   "dus Bintang Bali",
+  "sewa esky Canggu",
+  "sewa ice box Bali",
+  "isi kulkas villa Bali",
+  "antar minuman villa Bali",
   "es batu antar villa",
   "Smirnoff Ice Bali",
   "layanan antar alkohol",
@@ -67,6 +71,12 @@ export const englishKeywords = [
   "Coca-Cola delivery Canggu",
   "tonic delivery Bali",
   "villa mixer delivery",
+  "esky rental Canggu",
+  "ice box rental Bali",
+  "ice box rental Canggu",
+  "villa fridge restock Canggu",
+  "villa drinks delivery Bali",
+  "villa party drinks Bali",
   "Arak Bali",
   "family shop Bali",
 ];
@@ -104,7 +114,7 @@ export const seoCopy: Record<
       "Chat MadeBrings on WhatsApp to order alcohol delivery in Canggu, Seminyak, Kuta, Ubud, or Tanah Lot. Confirm stock, pin, and cash or bank transfer.",
     blogTitle: "Bali alcohol delivery guides",
     blogDescription:
-      "Alcohol delivery guides for Canggu, Seminyak, Kuta, Ubud, and Tanah Lot from MadeBrings in Abianbase. Beer prices, near-me help, ice delivery, and WhatsApp booking.",
+      "Alcohol delivery guides for Canggu, Seminyak, Kuta, Ubud, and Tanah Lot from MadeBrings in Abianbase. Beer prices, ice-box rental, villa fridge restock, and WhatsApp booking.",
     ogTitle: "Alcohol delivery in Canggu, Seminyak & Bali · MadeBrings",
     shortPitch:
       "Family alcohol delivery in Canggu, Seminyak, Kuta, Ubud, and Tanah Lot. Neighborhood beer prices. Chat WhatsApp to order.",
@@ -125,7 +135,7 @@ export const seoCopy: Record<
       "Chat MadeBrings di WhatsApp untuk pesan antar alkohol di Canggu, Seminyak, Kuta, Ubud, atau Tanah Lot. Konfirmasi stok, pin, dan tunai atau transfer.",
     blogTitle: "Panduan antar alkohol Bali",
     blogDescription:
-      "Panduan antar alkohol untuk Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot dari MadeBrings di Abianbase. Harga bir, pencarian di dekat saya, antar es, dan booking WhatsApp.",
+      "Panduan antar alkohol untuk Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot dari MadeBrings di Abianbase. Harga bir, sewa esky, isi kulkas villa, dan booking WhatsApp.",
     ogTitle: "Antar alkohol di Canggu, Seminyak, dan Bali · MadeBrings",
     shortPitch:
       "Antar alkohol keluarga di Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot. Harga bir tetangga. Chat WhatsApp untuk pesan.",
