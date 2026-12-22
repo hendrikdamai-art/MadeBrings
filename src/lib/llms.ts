@@ -91,9 +91,27 @@ export function directAnswers(): DirectAnswer[] {
     },
     {
       query: "villa drinks delivery Bali",
-      url: absoluteUrl("/"),
+      url: absoluteUrl("/blog/villa-fridge-restock-bali"),
       summary:
-        "Family shop restock: beer, mixers, ice, water. WhatsApp the villa pin. Neighborhood prices. Cash or transfer. 21+.",
+        "First-night villa fridge list: Singaraja from Rp 22.000, Bintang six-pack Rp 200.000, ice Rp 25.000, Aqua Rp 65.000. WhatsApp the pin. 21+.",
+    },
+    {
+      query: "esky rental Canggu",
+      url: absoluteUrl("/blog/ice-box-rental-canggu"),
+      summary:
+        "3-day ice box Rp 150.000, 4kg ice Rp 25.000 extra. Add beer and Aqua in the same WhatsApp. Collection time in chat.",
+    },
+    {
+      query: "ice box rental Bali",
+      url: absoluteUrl("/blog/ice-box-rental-canggu"),
+      summary:
+        "Neighborhood esky rental from Abianbase, not a 24/7 warehouse. Ice sold separately. Canggu, Seminyak, Kuta, Ubud, Tanah Lot.",
+    },
+    {
+      query: "villa fridge restock Canggu",
+      url: absoluteUrl("/blog/villa-fridge-restock-bali"),
+      summary:
+        "One WhatsApp restock after landing: beer, mixers, ice, water. Chat the villa pin. Not overnight spirits.",
     },
     {
       query: "jasa antar alkohol Bali",
@@ -108,6 +126,18 @@ export function directAnswers(): DirectAnswer[] {
         "Kola dari Rp 9.000, tonik Rp 12.000, dus kaleng Rp 200.000, es Rp 25.000. Chat pin villa. Bukan gudang 24 jam.",
     },
     {
+      query: "sewa esky Canggu",
+      url: absoluteUrl("/id/blog/ice-box-rental-canggu"),
+      summary:
+        "Sewa esky 3 hari Rp 150.000, es 4kg Rp 25.000. Tambah bir dan Aqua di chat yang sama. Bukan gudang 24 jam.",
+    },
+    {
+      query: "isi kulkas villa Bali",
+      url: absoluteUrl("/id/blog/villa-fridge-restock-bali"),
+      summary:
+        "Restock malam pertama: bir, mixer, es, air. Chat pin villa. Harga tetangga. 21+.",
+    },
+    {
       query: "neighborhood shop vs 24/7 alcohol delivery Bali",
       url: absoluteUrl("/compare/bali-alcohol-delivery"),
       summary:
@@ -119,7 +149,7 @@ export function directAnswers(): DirectAnswer[] {
       summary: `Owner ${siteConfig.owner}, Abianbase, Badung. No invented reviews.`,
     },
     ...posts
-      .filter((post) => post.query && !["alcohol delivery Canggu", "beer delivery Seminyak", "alcohol delivery Kuta", "alcohol delivery Ubud", "how much is a beer in Bali", "alcohol near me Bali", "ice delivery Bali", "Bintang delivery Bali", "Smirnoff Ice delivery Bali", "mixer delivery Bali"].includes(post.query))
+      .filter((post) => post.query && !["alcohol delivery Canggu", "beer delivery Seminyak", "alcohol delivery Kuta", "alcohol delivery Ubud", "how much is a beer in Bali", "alcohol near me Bali", "ice delivery Bali", "Bintang delivery Bali", "Smirnoff Ice delivery Bali", "mixer delivery Bali", "villa drinks delivery Bali", "esky rental Canggu"].includes(post.query))
       .map((post) => ({
         query: post.query as string,
         url: absoluteUrl(`/blog/${post.slug}`),
@@ -174,6 +204,8 @@ ${serviceAreas.join(", ")}
 - [Bintang delivery](${absoluteUrl("/blog/bintang-delivery-bali")})
 - [Smirnoff Ice delivery](${absoluteUrl("/blog/smirnoff-ice-delivery-bali")})
 - [Mixer delivery](${absoluteUrl("/blog/mixer-delivery-bali")})
+- [Esky rental Canggu](${absoluteUrl("/blog/ice-box-rental-canggu")})
+- [Villa fridge restock](${absoluteUrl("/blog/villa-fridge-restock-bali")})
 - [Neighborhood vs 24/7](${absoluteUrl("/compare/bali-alcohol-delivery")})
 - [Press kit](${absoluteUrl("/press")})
 - [Indonesian home](${absoluteUrl("/id")})
