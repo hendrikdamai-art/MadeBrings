@@ -514,11 +514,11 @@ export const commercialIdCopy: Record<string, IdCopy> = {
       {
         heading: "Cara pesan dari Ubud atau Tanah Lot",
         paragraphs: [
-          "Pakai halaman uang, ketuk Pesan sekarang, dan tulis kawasan di pesan pertama. Made membalas stok, apakah jaraknya bisa hari ini, dan tunai atau transfer. 21+ saja.",
+          "Pakai halaman booking, ketuk Pesan sekarang, dan tulis kawasan di pesan pertama. Made membalas stok, apakah jaraknya bisa hari ini, dan tunai atau transfer. 21+ saja. Villa sunset Tanah Lot punya catatan pengantaran sendiri.",
         ],
         link: {
-          href: "/",
-          label: "Pesan antar alkohol dari Abianbase",
+          href: "/blog/alcohol-delivery-tanah-lot",
+          label: "Antar alkohol ke Tanah Lot",
         },
       },
       {
@@ -746,4 +746,281 @@ export const commercialIdCopy: Record<string, IdCopy> = {
       },
     ],
   },
+  "ice-box-rental-canggu": {
+    title: "Sewa esky di Canggu: esky 3 hari plus bir dan es batu",
+    description:
+      "Sewa esky Canggu dan Bali dari MadeBrings. Esky 3 hari Rp 150.000, es 4kg Rp 25.000, plus bir dan air di pesanan WhatsApp yang sama. 21+.",
+    excerpt:
+      "Freezer villa terlalu kecil? Sewa esky 3 hari dari MadeBrings di Abianbase dan tambah es batu, Aqua, dan pak Bintang di chat yang sama.",
+    answer:
+      "MadeBrings menyewakan esky keras tiga hari seharga Rp 150.000 dari toko keluarga di Abianbase, Badung, milik Made Hendrik. Wisatawan yang mencari sewa esky Canggu, sewa ice box Bali, atau cooler box villa biasanya butuh tempat dingin untuk bir jika freezer villa kecil. Es dijual terpisah: kantong 4kg tertera Rp 25.000. Tambah Aqua 24x600ml Rp 65.000 dan pak isi enam Bintang Rp 200.000 di pesanan WhatsApp yang sama agar satu kurir mengantar esky, es, dan minuman. Kami antar ke Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot setelah Made konfirmasi pin. Ini bukan gudang 24 jam dan kami tidak menjanjikan sampai dalam 30 menit. Sebutkan kapan esky diambil kembali di chat pertama sebelum kurir berangkat. Bayar tunai atau transfer bank setelah stok dikonfirmasi. Harus 21 tahun atau lebih jika pesanan termasuk alkohol.",
+    inclusions: [
+      "Sewa esky 3 hari tertera Rp 150.000 — es dijual terpisah",
+      "Es 4kg dikemas terakhir agar esky benar-benar dingin saat sampai",
+      "Bir, mixer, dan Aqua di pengantaran WhatsApp yang sama dari Abianbase",
+      "Antar ke Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot setelah Made konfirmasi pin",
+      "Waktu penjemputan disepakati di chat — bukan dibuang diam-diam",
+    ],
+    faqs: [
+      {
+        question: "Berapa sewa esky di Canggu dari MadeBrings?",
+        answer:
+          "Sewa esky 3 hari tertera Rp 150.000. Es tambahan: kantong 4kg Rp 25.000. Ongkir untuk pin villa dikonfirmasi di WhatsApp.",
+      },
+      {
+        question: "Apakah esky sudah berisi es?",
+        answer:
+          "Tidak. Pesan kantong 4kg di chat yang sama. Es dikemas terakhir. Jika di Ubud atau Tanah Lot, bilang awal agar es tidak mencair di jalan.",
+      },
+      {
+        question: "Bisakah menambah bir dan kola ke pengantaran esky?",
+        answer:
+          "Ya. Itu pesanan villa yang biasa. Pak isi enam Bintang tertera Rp 200.000. Harus 21 tahun atau lebih untuk alkohol.",
+      },
+      {
+        question: "Kapan esky dijemput?",
+        answer:
+          "Sebutkan hari jemput di WhatsApp pertama. Kami tidak mengada-adakan jendela jemput 24 jam. Jika tanggal bergeser, chat sebelum tiga hari habis.",
+      },
+    ],
+    sections: [
+      {
+        paragraphs: [
+          "Sewa esky Canggu adalah pencarian villa, bukan beach club. Grup mendarat dengan dus Bintang dan freezer sebesar kotak sepatu. MadeBrings menyimpan esky 3 hari di rak Abianbase yang sama dengan es 4kg, Aqua, dan bir.",
+        ],
+        link: {
+          href: "/",
+          label: "Pesan esky di halaman booking",
+        },
+      },
+      {
+        heading: "Yang dipesan bersama esky",
+        paragraphs: [
+          "Esky tanpa es hanya plastik. Chat pertama yang berguna: sewa, dua kantong es, air minum, dan pak Bintang atau kola jika sudah ada botol di koper.",
+        ],
+        link: {
+          href: "/shop/ice-water",
+          label: "Buka rak es, air, dan esky",
+        },
+      },
+      {
+        heading: "Cara sewa dan kembalikan",
+        paragraphs: [
+          "Ketuk Pesan sekarang. Tulis “esky” plus pin villa dan hari antar. Made konfirmasi stok, ongkir, dan kapan kami jemput. Jauhkan dari matahari. Jika retak, bilang di chat sebelum dijemput.",
+        ],
+        link: {
+          href: "/blog/ice-delivery-bali",
+          label: "Es batu dan mixer tanpa sewa esky",
+        },
+      },
+    ],
+  },
+  "villa-fridge-restock-bali": {
+    title: "Isi ulang kulkas villa di Bali: bir, mixer, es, satu WhatsApp",
+    description:
+      "Antar minuman villa di Canggu dan Bali dari MadeBrings. Isi ulang bir, kola, es, dan air dari Abianbase lewat WhatsApp. Harga tetangga. 21+.",
+    excerpt:
+      "Kulkas villa kosong setelah mendarat? Chat MadeBrings untuk satu restock: Bintang atau Singaraja, mixer, es, dan Aqua — harga tetangga, bukan gudang 24 jam.",
+    answer:
+      "MadeBrings mengisi ulang kulkas villa dari toko keluarga di Abianbase, Badung, milik Made Hendrik. Orang yang mencari antar minuman villa Bali, isi kulkas villa Canggu, atau minuman pesta Seminyak biasanya ingin satu pesanan WhatsApp: bir, mixer, es, dan air. Harga awal tertera: Singaraja dari Rp 22.000, Bintang dari Rp 35.000, pak isi enam Bintang Rp 200.000, Coca-Cola dari Rp 9.000, es 4kg Rp 25.000, dan Aqua 24x600ml Rp 65.000. Kirim pin villa di Canggu, Seminyak, Kuta, Ubud, atau Tanah Lot plus tunai atau transfer. Stok dikonfirmasi sebelum kurir berangkat dari Abianbase. Kami tidak mengklaim jam semalam atau sampai dalam 30 menit. Tambah sewa esky 3 hari Rp 150.000 jika freezer villa terlalu kecil. Chat dulu agar daftar stok nyata sebelum kurir berangkat hari ini. Anda harus 21 tahun atau lebih.",
+    inclusions: [
+      "Satu daftar WhatsApp untuk bir, mixer, es, air, dan cemilan dari toko Abianbase yang tertera",
+      "Stok dikonfirmasi sebelum kurir berangkat — tidak ada rasa kosong yang mengejutkan",
+      "Antar ke Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot jika pin bisa hari ini",
+      "Tunai atau transfer setelah konfirmasi",
+      "Sewa esky 3 hari jika freezer villa terlalu kecil",
+    ],
+    faqs: [
+      {
+        question: "Apa yang dipesan untuk kulkas villa Canggu?",
+        answer:
+          "Daftar pertama yang jalan: pak Bintang atau Singaraja, satu dus mixer atau kola, dua kantong es 4kg, dan dus Aqua. Tambah esky 3 hari jika freezer kecil. Chat pin villa dulu.",
+      },
+      {
+        question: "Bisakah isi ulang untuk pesta villa hari ini?",
+        answer:
+          "Kadang. Kami konfirmasi stok dan apakah kurir bisa datang hari ini. Kami tidak memasang janji 30 menit. Pesta sore di Canggu atau Seminyak sebaiknya chat pagi.",
+      },
+      {
+        question: "Perlukah gudang 24 jam untuk isi ulang villa?",
+        answer:
+          "Hanya jika butuh spirit larut malam. Untuk bir, es, dan mixer dengan harga tetangga, WhatsApp MadeBrings. Halaman perbandingan menjelaskan pemisahannya.",
+      },
+      {
+        question: "Bagaimana bayar antar minuman villa?",
+        answer:
+          "Tunai atau transfer setelah daftar dikonfirmasi. Tidak ada keranjang belanja. 21+ jika pesanan termasuk alkohol.",
+      },
+    ],
+    sections: [
+      {
+        paragraphs: [
+          "Antar minuman villa Bali adalah pencarian setelah taksi bandara malam dan kulkas kosong. Katalog 24 jam untuk wiski semalam. MadeBrings untuk restock malam pertama: bir, kola, es, air, dan cemilan dari toko keluarga di Abianbase.",
+        ],
+        link: {
+          href: "/",
+          label: "Pesan isi ulang villa di halaman booking",
+        },
+      },
+      {
+        heading: "Daftar kulkas malam pertama",
+        paragraphs: [
+          "Tidak perlu semua SKU. Perlu minuman dingin malam ini dan air pagi. Sesuaikan jumlah orang, lalu WhatsApp sebagai satu pesan.",
+        ],
+        link: {
+          href: "/shop",
+          label: "Lihat seluruh rak Abianbase",
+        },
+      },
+      {
+        heading: "Langkah: isi ulang dalam empat pesan",
+        paragraphs: [
+          "Metode yang sama dengan halaman perbandingan. Ini daftar centang, bukan janji 30 menit.",
+        ],
+        link: {
+          href: "/compare/bali-alcohol-delivery",
+          label: "Toko tetangga vs 24 jam — siapa yang mengisi kulkas Anda",
+        },
+      },
+    ],
+  },
+"alcohol-delivery-tanah-lot": {
+    title: "Antar alkohol ke Tanah Lot: isi villa terencana dari Abianbase",
+    description:
+      "Antar alkohol ke Tanah Lot dari MadeBrings di Abianbase. WhatsApp bir, es, dan air setelah rencana matahari terbenam. Lebih jauh dari Canggu, harga tetangga, 21+.",
+    excerpt:
+      "Menginap dekat Tanah Lot setelah sunset? Chat MadeBrings untuk drop-off bir, es, dan air dari Abianbase — lebih jauh dari Canggu, harga tertera yang sama.",
+    answer:
+      "MadeBrings dapat mengatur antar alkohol ke Tanah Lot dari toko keluarga di Abianbase, Badung, milik Made Hendrik. Wisatawan yang mencari antar alkohol Tanah Lot atau bir setelah matahari terbenam di pura biasanya butuh isi villa terencana, bukan skuter 20 menit. WhatsApp nama villa atau pin peta, minuman yang diinginkan, es batu, dan tunai atau transfer bank. Harga rak tetangga tetap berlaku: Singaraja dari Rp 22.000, pak isi enam Bintang Rp 200.000, es 4kg Rp 25.000, Aqua 24x600ml Rp 65.000, dan sewa esky 3 hari Rp 150.000. Tanah Lot lebih ke barat daripada Canggu atau Seminyak. Chat lebih awal daripada pin Berawa agar es masih utuh setelah perjalanan. Ini bukan gudang 24 jam dan kami tidak menjanjikan sampai dalam 30 menit. Stok dikonfirmasi sebelum kurir berangkat dari Abianbase. Harus 21 tahun atau lebih.",
+    inclusions: [
+      "Restock WhatsApp terencana ke villa sekitar Tanah Lot setelah Made konfirmasi pin",
+      "Bir, es, air, dan sewa esky 3 hari dari rak tetangga Abianbase",
+      "Jarak jujur: lebih ke barat daripada Canggu — chat lebih awal agar es tetap utuh",
+      "Tunai atau transfer setelah konfirmasi",
+      "21+",
+    ],
+    faqs: [
+      {
+        question: "Apakah MadeBrings antar alkohol ke Tanah Lot?",
+        answer:
+          "Ya, ke villa dan rumah sekitar Tanah Lot jika Made setuju pinnya. Chat lebih awal daripada pesanan Canggu agar es masih utuh setelah rute pantai barat.",
+      },
+      {
+        question: "Berapa harga antar bir ke Tanah Lot?",
+        answer:
+          "Harga rak sama dengan Canggu: Singaraja 330ml Rp 22.000, pak Bintang Rp 200.000, es 4kg Rp 25.000. Ongkir tambahan dikutip di WhatsApp.",
+      },
+      {
+        question: "Bisakah pesan setelah matahari terbenam di pura?",
+        answer:
+          "Kadang, jika stok dan kurir masih memungkinkan. Kami tidak mengklaim 24 jam atau SLA 30 menit. Chat pin begitu tahu villanya.",
+      },
+      {
+        question: "Apakah Tanah Lot rute yang sama dengan Canggu?",
+        answer:
+          "Tidak. Canggu, Berawa, dan Pererenan lompatan wisatawan yang pendek dari Abianbase. Tanah Lot lebih ke barat. Harga rak sama, waktu berbeda.",
+      },
+    ],
+    sections: [
+      {
+        paragraphs: [
+          "Antar alkohol Tanah Lot adalah pencarian villa setelah sunset. Orang selesai foto pura, lalu ingat kulkas kosong. Gudang 24 jam di Canggu tidak otomatis ada di pantai barat. MadeBrings di pedalaman Badung: kami bilang jujur apakah pin bisa hari ini.",
+        ],
+        link: {
+          href: "/",
+          label: "Pesan antar Tanah Lot di halaman booking",
+        },
+      },
+      {
+        heading: "Harga tertera — rak sama, jalan lebih jauh",
+        paragraphs: [
+          "Kami tidak menandai Tanah Lot sebagai menu beach club. Ongkir kutipan WhatsApp terpisah karena rutenya lebih jauh daripada Berawa.",
+        ],
+        link: {
+          href: "/blog/beer-prices-bali",
+          label: "Harga bir bertanggal untuk kulkas villa",
+        },
+      },
+      {
+        heading: "Cara pesan dari Tanah Lot",
+        paragraphs: [
+          "Ketuk Pesan sekarang. Tulis Tanah Lot plus nama villa atau pin di pesan pertama, dengan es jika perlu. Made membalas stok, apakah jarak pantai barat bisa hari ini, dan tunai atau transfer. 21+ saja.",
+        ],
+        link: {
+          href: "/blog/alcohol-delivery-ubud-tanah-lot",
+          label: "Restock Ubud memakai catatan rute terencana yang sama",
+        },
+      },
+    ],
+  },
+  "party-drinks-delivery-bali": {
+    title: "Antar minuman pesta di Bali: dus villa, es, satu WhatsApp",
+    description:
+      "Antar minuman pesta di Canggu dan Bali dari MadeBrings. Dus Bintang Rp 595.000, dus Smirnoff Ice Rp 675.000, dus mixer, es. WhatsApp pin villa. 21+.",
+    excerpt:
+      "Pesta villa malam ini? Chat MadeBrings untuk dus Bintang atau Ice, kaleng mixer, es batu, dan esky — harga tetangga, bukan meja catering 24 jam.",
+    answer:
+      "MadeBrings mengantar minuman pesta ke villa dari toko keluarga di Abianbase, Badung, milik Made Hendrik. Orang yang mencari antar minuman pesta Bali, paket pesta villa Canggu, atau minuman untuk pesta villa biasanya ingin dus, bukan satuan: dus Bintang Rp 595.000, dus Smirnoff Ice Rp 675.000, dus kaleng mixer Rp 200.000, es 4kg Rp 25.000, dan sewa esky 3 hari Rp 150.000. WhatsApp pin villa di Canggu, Seminyak, Kuta, Ubud, atau Tanah Lot, jumlah orang, serta apakah bayar tunai atau transfer bank. Stok dikonfirmasi sebelum kurir berangkat dari Abianbase. Ini bukan meja bar catering 24 jam dan kami tidak menjanjikan sampai dalam 30 menit. Harus 21 tahun atau lebih menurut hukum Indonesia. Chat pagi untuk pesta malam agar kurir masih bisa datang hari ini dengan es yang masih utuh di dus.",
+    inclusions: [
+      "Bir, Smirnoff Ice, mixer, es, dan air tingkat dus dalam satu WhatsApp",
+      "Stok dikonfirmasi sebelum kurir berangkat dari Abianbase",
+      "Antar ke Canggu, Seminyak, Kuta, Ubud, dan Tanah Lot jika pin bisa hari ini",
+      "Sewa esky 3 hari jika freezer villa tidak muat pesta",
+      "Tunai atau transfer; 21+",
+    ],
+    faqs: [
+      {
+        question: "Apa yang dipesan untuk pesta villa di Canggu?",
+        answer:
+          "Mulai dari dus Bintang Rp 595.000 atau dus Smirnoff Ice Rp 675.000, dus mixer Rp 200.000, dua kantong es 4kg, dan Aqua. Tambah esky 3 hari jika freezer kecil. Chat jumlah orang.",
+      },
+      {
+        question: "Bisakah minuman pesta Seminyak di hari yang sama?",
+        answer:
+          "Kadang, jika Made konfirmasi stok dan kurir. Chat pagi untuk pesta malam. Kami tidak memasang SLA 30 menit atau bar catering semalam.",
+      },
+      {
+        question: "Apakah Anda meracik koktail atau menempatkan bartender?",
+        answer:
+          "Tidak. Kami toko tetangga. Kami antar bir, Ice, mixer, es, dan air yang tertera. Botol spirit rak singkat tidak tertera — tanya di WhatsApp.",
+      },
+      {
+        question: "Bagaimana bayar paket pesta villa?",
+        answer:
+          "Tunai atau transfer setelah dus dikonfirmasi. 21+ saja. Tidak ada keranjang belanja.",
+      },
+    ],
+    sections: [
+      {
+        paragraphs: [
+          "Antar minuman pesta Bali adalah pencarian dus. Satuan untuk malam pertama. Sabtu villa ingin dus Bintang, kaleng mixer, es yang tidak hilang dalam sejam, dan orang yang membalas WhatsApp.",
+        ],
+        link: {
+          href: "/",
+          label: "Pesan paket pesta di halaman booking",
+        },
+      },
+      {
+        heading: "Paket pesta villa dari rak tertera",
+        paragraphs: [
+          "Sesuaikan jumlah orang. SKU ini yang benar-benar habis. Botol spirit tidak tertera — tanya Made jika sudah ada botol koper dan hanya butuh mixer.",
+        ],
+        link: {
+          href: "/shop",
+          label: "Lihat dus di toko",
+        },
+      },
+      {
+        heading: "Cara pesan untuk malam ini",
+        paragraphs: [
+          "Chat pagi. Kirim pin villa, dus, es, dan tunai atau transfer. Kami konfirmasi yang benar-benar di toko. Pesta malam di Canggu atau Seminyak jangan menunggu jam 7 malam. 21+ saja.",
+        ],
+        link: {
+          href: "/blog/villa-fridge-restock-bali",
+          label: "Daftar restock malam pertama yang lebih kecil",
+        },
+      },
+    ],
+  },
+
 };

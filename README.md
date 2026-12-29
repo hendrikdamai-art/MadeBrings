@@ -102,6 +102,10 @@ Checkout is already a separate adapter. Replacing WhatsApp with another payment 
 - `/blog/smirnoff-ice-delivery-bali`
 - `/blog/mixer-delivery-bali` cola, tonic, and ice for villa bars
 - `/blog/where-to-buy-beer-canggu` tourist “near me” shop-hunt query (Berawa, Pererenan, Echo Beach)
+- `/blog/ice-box-rental-canggu` 3-day esky rental
+- `/blog/villa-fridge-restock-bali` first-night villa fridge list
+- `/blog/alcohol-delivery-tanah-lot` dedicated Tanah Lot restock
+- `/blog/party-drinks-delivery-bali` villa party boxes
 - `/compare/bali-alcohol-delivery` neighborhood shop vs 24/7 (methodology)
 - `/press` media kit
 - `/blog/bali-holiday-guide-badung`

@@ -1111,11 +1111,11 @@ export const commercialPosts: BlogPost[] = [
       {
         heading: "How to book from Ubud or Tanah Lot",
         paragraphs: [
-          "Use the money page, tap Order now, and write the area in the first message. Made replies with stock, whether the distance works today, and cash or transfer. 21+ only.",
+          "Use the money page, tap Order now, and write the area in the first message. Made replies with stock, whether the distance works today, and cash or transfer. 21+ only. Tanah Lot sunset stays have a dedicated delivery note.",
         ],
         link: {
-          href: "/",
-          label: "Book alcohol delivery from Abianbase",
+          href: "/blog/alcohol-delivery-tanah-lot",
+          label: "Alcohol delivery to Tanah Lot",
         },
       },
       {
@@ -1247,6 +1247,437 @@ export const commercialPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "ice-box-rental-canggu",
+    intent: "commercial",
+    query: "esky rental Canggu",
+    bookingHref: "/",
+    priceProductIds: [
+      "rent-ice-box-3-days",
+      "ice-bag-4kg",
+      "aqua-mineral-600-box",
+      "bintang-330-6pack",
+      "coca-cola-original-250",
+    ],
+    inclusions: [
+      "A 3-day hard ice-box rental listed at Rp 150.000 — ice sold separately",
+      "4kg ice bags packed last so the box is actually cold on arrival",
+      "Beer, mixers, and Aqua in the same WhatsApp run from Abianbase",
+      "Drop-off in Canggu, Seminyak, Kuta, Ubud, and Tanah Lot after Made confirms the pin",
+      "A collection time agreed in the chat — not a silent dump-and-forget",
+    ],
+    answer:
+      "MadeBrings rents a hard ice box for three days at Rp 150.000 from the family shop in Abianbase, Badung, owned by Made Hendrik. Tourists who search esky rental Canggu, ice box rental Bali, or cooler box villa usually need somewhere to keep beer cold when the villa freezer is tiny. Ice is sold separately: a 4kg bag is listed at Rp 25.000. Add Aqua 24x600ml at Rp 65.000 and a Bintang six-pack at Rp 200.000 in the same WhatsApp order so one rider drops the box, the bags, and the drinks. We run to Canggu, Seminyak, Kuta, Ubud, and Tanah Lot after Made confirms the pin. This is not a 24/7 warehouse and we do not publish a 30-minute SLA. Say when the box should be collected. Pay cash or bank transfer. You must be 21 or older if the order includes alcohol.",
+    faqs: [
+      {
+        question: "How much is ice box rental in Canggu from MadeBrings?",
+        answer:
+          "The 3-day ice-box rental is listed at Rp 150.000. Ice is extra: a 4kg bag is Rp 25.000. Delivery cost for your villa pin is confirmed on WhatsApp.",
+      },
+      {
+        question: "Does the esky come with ice?",
+        answer:
+          "No. Order 4kg bags in the same chat. We pack ice last. If you are in Ubud or Tanah Lot, say so early so the bag is not a melted errand.",
+      },
+      {
+        question: "Can I add beer and cola to the ice-box run?",
+        answer:
+          "Yes. That is the usual villa order. A Bintang six-pack is listed at Rp 200.000. You must be 21 or older for alcohol.",
+      },
+      {
+        question: "When do you collect the ice box?",
+        answer:
+          "Tell Made the pickup day in the first WhatsApp. We do not invent a silent 24/7 collection window. If the dates slip, chat before the three days end.",
+      },
+    ],
+    title: "Esky rental in Canggu: 3-day ice box with beer and bags",
+    description:
+      "Ice box rental in Canggu and Bali from MadeBrings. 3-day esky Rp 150.000, 4kg ice Rp 25.000, plus beer and water on the same WhatsApp order. 21+.",
+    excerpt:
+      "Villa freezer too small? Rent a 3-day ice box from MadeBrings in Abianbase and add ice bags, Aqua, and a Bintang six-pack in the same chat.",
+    keywords: [
+      "esky rental Canggu",
+      "ice box rental Bali",
+      "ice box rental Canggu",
+      "cooler box rental Bali",
+      "cooler box villa Canggu",
+      "rent ice box Canggu",
+      "ice delivery Canggu",
+      "villa esky Bali",
+    ],
+    datePublished: "2026-12-29",
+    dateModified: "2026-12-29",
+    readingMinutes: 5,
+    heroImage: cdnImage("photo-1621263764928-df1444c5e859"),
+    heroAlt: "Ice and a cooler box ready for a Canggu villa drinks run",
+    sections: [
+      {
+        paragraphs: [
+          "Esky rental Canggu is a villa query, not a beach-club query. Groups land with a crate of Bintang and a freezer the size of a shoebox. MadeBrings keeps a 3-day ice box on the same Abianbase shelf as 4kg ice bags, Aqua, and beer.",
+          "This page is the rental booking note. The homepage still takes the WhatsApp order. Chat first so the box is actually free those three days.",
+        ],
+        link: {
+          href: "/",
+          label: "Book the ice box on the money page",
+        },
+      },
+      {
+        heading: "What to order with the ice box",
+        paragraphs: [
+          "The box without ice is just plastic. A useful first chat is the rental, two ice bags, drinking water, and either a Bintang six-pack or cola if you already have a bottle in the suitcase.",
+        ],
+        list: [
+          "3-day ice-box rental — Rp 150.000 listed, ice extra",
+          "4kg ice bag — Rp 25.000 listed",
+          "Aqua 24 × 600ml — Rp 65.000 listed",
+          "Bintang six-pack — Rp 200.000 listed",
+        ],
+        link: {
+          href: "/shop/ice-water",
+          label: "Open the ice, water, and esky shelf",
+        },
+      },
+      {
+        heading: "How to rent and return",
+        paragraphs: [
+          "Tap Order now. Write “ice box” plus the villa pin and the day you need it dropped. Made confirms stock, the delivery cost, and when we should collect it. Keep the box out of the sun. If something cracks, say so in the chat before the pickup.",
+        ],
+        link: {
+          href: "/blog/ice-delivery-bali",
+          label: "Ice bags and mixer runs without a rental box",
+        },
+      },
+    ],
+  },
+  {
+    slug: "villa-fridge-restock-bali",
+    intent: "commercial",
+    query: "villa drinks delivery Bali",
+    bookingHref: "/",
+    priceProductIds: [
+      "singaraja-pilsner-330",
+      "bintang-330-6pack",
+      "smirnoff-ice-275-6pack",
+      "coca-cola-original-box",
+      "ice-bag-4kg",
+      "aqua-mineral-600-box",
+      "rent-ice-box-3-days",
+    ],
+    inclusions: [
+      "One WhatsApp list for beer, mixers, ice, water, and snacks from the listed Abianbase shop",
+      "Stock confirmed before a rider leaves — no surprise empty flavours",
+      "Delivery to Canggu, Seminyak, Kuta, Ubud, and Tanah Lot when the pin works today",
+      "Cash or bank transfer after confirmation",
+      "A 3-day ice box you can add if the villa freezer is tiny",
+    ],
+    answer:
+      "MadeBrings restocks villa fridges from a family shop in Abianbase, Badung, owned by Made Hendrik. People who search villa drinks delivery Bali, villa fridge restock Canggu, or party drinks Seminyak usually want one WhatsApp order: beer, mixers, ice, and water. Listed starter prices are Singaraja from Rp 22.000, Bintang from Rp 35.000, a Bintang six-pack at Rp 200.000, Coca-Cola from Rp 9.000, a 4kg ice bag at Rp 25.000, and Aqua 24x600ml at Rp 65.000. Send a villa pin in Canggu, Seminyak, Kuta, Ubud, or Tanah Lot plus cash or bank transfer. Stock is confirmed before a rider leaves. We do not claim overnight hours or a 30-minute window. Add the 3-day ice box at Rp 150.000 if the freezer is tiny. Chat first so the list is real. You must be 21 or older.",
+    faqs: [
+      {
+        question: "What should I order for a Canggu villa fridge?",
+        answer:
+          "A working first list is a Bintang or Singaraja six-pack, one mixer can box or cola, two 4kg ice bags, and a box of Aqua. Add the 3-day ice box if the freezer is small. Chat the villa pin first.",
+      },
+      {
+        question: "Can you restock for a villa party the same day?",
+        answer:
+          "Sometimes. We confirm stock and whether a rider can come today. We do not publish a 30-minute SLA. Evening parties in Canggu or Seminyak should chat in the morning.",
+      },
+      {
+        question: "Do I need a 24/7 warehouse for a villa restock?",
+        answer:
+          "Only if you need overnight spirits. For beer, ice, and mixers at neighborhood prices, WhatsApp MadeBrings. The comparison page explains the split.",
+      },
+      {
+        question: "How do I pay for a villa drinks delivery?",
+        answer:
+          "Cash or bank transfer after we confirm the list. There is no trolley checkout. 21+ only if the order includes alcohol.",
+      },
+    ],
+    title: "Villa fridge restock in Bali: beer, mixers, ice, one WhatsApp",
+    description:
+      "Villa drinks delivery in Canggu and Bali from MadeBrings. Restock beer, cola, ice, and water from Abianbase on WhatsApp. Neighborhood prices. 21+.",
+    excerpt:
+      "Empty villa fridge after landing? Chat MadeBrings for one restock: Bintang or Singaraja, mixers, ice bags, and Aqua — neighborhood prices, not a 24/7 warehouse.",
+    keywords: [
+      "villa drinks delivery Bali",
+      "villa fridge restock Canggu",
+      "villa party drinks Bali",
+      "stock a villa fridge Bali",
+      "beer delivery villa Canggu",
+      "party drinks delivery Seminyak",
+      "villa restock WhatsApp Bali",
+      "drinks for villa Bali",
+    ],
+    datePublished: "2026-12-29",
+    dateModified: "2026-12-29",
+    readingMinutes: 6,
+    heroImage: cdnImage("photo-1514362545857-3bc16c4c7d1b"),
+    heroAlt: "Cold drinks on a villa table — the fridge restock tourists order after landing in Bali",
+    sections: [
+      {
+        paragraphs: [
+          "Villa drinks delivery Bali is the query after a late airport taxi and an empty fridge. 24/7 catalogs are built for overnight whisky. MadeBrings is built for the first-night restock: beer, cola, ice, water, and snacks from a family shop in Abianbase.",
+          "Use this page as the shopping list. Use the homepage as the booking chat. Send the pin before you count on a flavour.",
+        ],
+        link: {
+          href: "/",
+          label: "Book the villa restock on the money page",
+        },
+      },
+      {
+        heading: "A first-night villa fridge list",
+        paragraphs: [
+          "You do not need every SKU. You need cold drinks tonight and water in the morning. Scale the list for the number of people staying, then WhatsApp it as one message.",
+        ],
+        list: [
+          "Beer: Singaraja 330ml Rp 22.000 or Bintang six-pack Rp 200.000",
+          "Mixers: Coca-Cola 250ml from Rp 9.000, or a can box at Rp 200.000",
+          "Ice: 4kg bag Rp 25.000 — two bags if the fridge door stays open",
+          "Water: Aqua 24 × 600ml Rp 65.000",
+          "Optional: 3-day ice box Rp 150.000 if the freezer is tiny",
+        ],
+        link: {
+          href: "/shop",
+          label: "Browse the full Abianbase shelf",
+        },
+      },
+      {
+        heading: "Step-by-step: restock in four messages",
+        paragraphs: [
+          "This is the same method as the comparison page. It is a checklist, not a 30-minute promise.",
+        ],
+        list: [
+          "1. Open the shop and write the list — six-pack, ice, water, mixers",
+          "2. Tap Order now and paste the villa name or Google pin",
+          "3. Wait for Made to confirm what is actually on the shelf today",
+          "4. Pay cash or transfer, then stay at the villa for the drop",
+        ],
+        link: {
+          href: "/compare/bali-alcohol-delivery",
+          label: "Neighborhood shop vs 24/7 — who should restock you",
+        },
+      },
+      {
+        heading: "Canggu tonight, Ubud tomorrow?",
+        paragraphs: [
+          "Canggu, Berawa, Pererenan, and Seminyak are the usual same-day pins from Abianbase. Ubud and Tanah Lot are planned restocks. Kuta is an arrival six-pack plus ice. Area guides sit next to this list.",
+        ],
+        link: {
+          href: "/blog/alcohol-delivery-canggu",
+          label: "Alcohol delivery in Canggu",
+        },
+      },
+    ],
+  },
+  {
+    slug: "alcohol-delivery-tanah-lot",
+    intent: "commercial",
+    query: "alcohol delivery Tanah Lot",
+    bookingHref: "/",
+    priceProductIds: [
+      "singaraja-pilsner-330",
+      "bintang-330-6pack",
+      "ice-bag-4kg",
+      "aqua-mineral-600-box",
+      "rent-ice-box-3-days",
+    ],
+    inclusions: [
+      "Planned WhatsApp restock to villas around Tanah Lot after Made confirms the pin",
+      "Listed neighborhood beer, ice, water, and a 3-day ice box from Abianbase",
+      "Honest distance: farther west than Canggu — chat earlier so ice still holds",
+      "Cash or bank transfer after confirmation",
+      "21+ only",
+    ],
+    answer:
+      "MadeBrings can arrange alcohol delivery to Tanah Lot from a family shop in Abianbase, Badung, owned by Made Hendrik. Tourists who search alcohol delivery Tanah Lot or beer after sunset at the temple usually need a planned villa restock, not a 20-minute scooter. WhatsApp the villa name or map pin, the drinks you want, ice, and cash or bank transfer. Listed prices stay the same: Singaraja from Rp 22.000, a Bintang six-pack at Rp 200.000, a 4kg ice bag at Rp 25.000, Aqua 24x600ml at Rp 65.000, and a 3-day ice box at Rp 150.000. Tanah Lot is farther west than Canggu. Chat earlier than a Berawa pin so ice is still ice after the run. This is not a 24-hour warehouse. Stock is confirmed before a rider leaves. You must be 21 or older.",
+    faqs: [
+      {
+        question: "Do you deliver alcohol to Tanah Lot?",
+        answer:
+          "Yes, to villas and homes around Tanah Lot when Made agrees the pin. Chat earlier than a Canggu order so ice still holds after the west-coast run.",
+      },
+      {
+        question: "How much is beer delivery to Tanah Lot?",
+        answer:
+          "Shelf prices are the same as Canggu: Singaraja 330ml Rp 22.000, Bintang six-pack Rp 200.000, ice 4kg Rp 25.000. Delivery cost is extra and quoted in WhatsApp.",
+      },
+      {
+        question: "Can I order after sunset at the temple?",
+        answer:
+          "Sometimes, if stock and a rider are still possible. We do not claim 24/7 or a 30-minute SLA. Chat the pin as soon as you know the villa.",
+      },
+      {
+        question: "Is Tanah Lot the same run as Canggu?",
+        answer:
+          "No. Canggu, Berawa, and Pererenan are the usual short tourist hops from Abianbase. Tanah Lot is farther west. Same listed prices, different timing.",
+      },
+    ],
+    title: "Alcohol delivery to Tanah Lot: planned villa restock from Abianbase",
+    description:
+      "Alcohol delivery to Tanah Lot from MadeBrings in Abianbase. WhatsApp beer, ice, and water after sunset plans. Farther than Canggu, neighborhood prices, 21+.",
+    excerpt:
+      "Staying near Tanah Lot after sunset? Chat MadeBrings for a planned beer, ice, and water drop from Abianbase — farther than Canggu, same listed prices.",
+    keywords: [
+      "alcohol delivery Tanah Lot",
+      "beer delivery Tanah Lot",
+      "Tanah Lot villa drinks",
+      "alcohol near Tanah Lot",
+      "beer after Tanah Lot sunset",
+      "Tabanan alcohol delivery",
+      "villa restock Tanah Lot",
+    ],
+    datePublished: "2026-12-29",
+    dateModified: "2026-12-29",
+    readingMinutes: 5,
+    heroImage: cdnImage("photo-1537996194471-e657df975ab4"),
+    heroAlt: "Temple gates at dusk — the Tanah Lot stay that needs a planned villa drinks drop",
+    sections: [
+      {
+        paragraphs: [
+          "Alcohol delivery Tanah Lot is a sunset-villa query. People finish the temple photo, then remember the fridge is empty. 24/7 warehouses in Canggu do not magically sit on the west coast. MadeBrings is inland Badung: we will tell you honestly whether the pin works today.",
+          "The booking page is still the homepage. This page is the distance note. Chat first.",
+        ],
+        link: {
+          href: "/",
+          label: "Book Tanah Lot delivery on the money page",
+        },
+      },
+      {
+        heading: "Listed prices — same shelf, longer road",
+        paragraphs: [
+          "We do not mark up Tanah Lot as a beach-club menu. Delivery cost is a separate WhatsApp quote because the run is farther than Berawa.",
+        ],
+        list: [
+          "Singaraja 330ml — Rp 22.000",
+          "Bintang six-pack — Rp 200.000",
+          "4kg ice bag — Rp 25.000",
+          "Aqua 24 × 600ml — Rp 65.000",
+          "3-day ice box — Rp 150.000",
+        ],
+        link: {
+          href: "/blog/beer-prices-bali",
+          label: "Dated beer prices for the villa fridge",
+        },
+      },
+      {
+        heading: "How to book from Tanah Lot",
+        paragraphs: [
+          "Tap Order now. Write Tanah Lot plus the villa name or pin in the first message, with ice if you need it. Made replies with stock, whether the west-coast distance works today, and cash or transfer. 21+ only.",
+        ],
+        link: {
+          href: "/blog/alcohol-delivery-ubud-tanah-lot",
+          label: "Ubud restocks use the same planned-run note",
+        },
+      },
+    ],
+  },
+  {
+    slug: "party-drinks-delivery-bali",
+    intent: "commercial",
+    query: "party drinks delivery Bali",
+    bookingHref: "/",
+    priceProductIds: [
+      "bintang-beer-box",
+      "smirnoff-ice-box",
+      "coca-cola-original-box",
+      "ice-bag-4kg",
+      "rent-ice-box-3-days",
+      "aqua-mineral-600-box",
+    ],
+    inclusions: [
+      "Box-level beer, Smirnoff Ice, mixer cans, ice, and water in one WhatsApp",
+      "Stock confirmed before a rider leaves Abianbase — no surprise empty boxes",
+      "Delivery to Canggu, Seminyak, Kuta, Ubud, and Tanah Lot when the pin works today",
+      "A 3-day ice box you can add if the villa freezer cannot hold a party",
+      "Cash or bank transfer; 21+",
+    ],
+    answer:
+      "MadeBrings delivers party drinks to villas from a family shop in Abianbase, Badung, owned by Made Hendrik. People who search party drinks delivery Bali, villa party pack Canggu, or drinks for a villa party usually want boxes, not singles: a Bintang box at Rp 595.000, a Smirnoff Ice box at Rp 675.000, mixer can boxes at Rp 200.000, 4kg ice bags at Rp 25.000, and a 3-day ice box at Rp 150.000. WhatsApp the villa pin in Canggu, Seminyak, Kuta, Ubud, or Tanah Lot, the headcount, and whether you will pay cash or bank transfer. We confirm stock before anyone rides out. This is not a 24/7 bar-catering desk and we do not publish a 30-minute SLA. You must be 21 or older. Chat in the morning for an evening party so the rider can still come today.",
+    faqs: [
+      {
+        question: "What should I order for a villa party in Canggu?",
+        answer:
+          "Start with a Bintang box at Rp 595.000 or a Smirnoff Ice box at Rp 675.000, a mixer can box at Rp 200.000, two 4kg ice bags, and Aqua. Add the 3-day ice box if the freezer is tiny. Chat the headcount.",
+      },
+      {
+        question: "Can you do same-day party drinks in Seminyak?",
+        answer:
+          "Sometimes, if Made confirms stock and a rider. Chat in the morning for an evening party. We do not publish a 30-minute SLA or overnight bar catering.",
+      },
+      {
+        question: "Do you mix cocktails or staff a bar?",
+        answer:
+          "No. We are a neighborhood shop. We deliver listed beer, Ice, mixers, ice, and water. Spirit bottles are a short unlisted shelf — ask on WhatsApp.",
+      },
+      {
+        question: "How do I pay for a villa party pack?",
+        answer:
+          "Cash or bank transfer after we confirm the boxes. 21+ only. There is no trolley checkout.",
+      },
+    ],
+    title: "Party drinks delivery in Bali: villa boxes, ice, one WhatsApp",
+    description:
+      "Party drinks delivery in Canggu and Bali from MadeBrings. Bintang box Rp 595.000, Smirnoff Ice box Rp 675.000, mixer boxes, ice. WhatsApp a villa pin. 21+.",
+    excerpt:
+      "Villa party tonight? Chat MadeBrings for boxes of Bintang or Ice, mixer cans, ice bags, and an esky — neighborhood prices, not a 24/7 catering desk.",
+    keywords: [
+      "party drinks delivery Bali",
+      "villa party drinks Canggu",
+      "villa party pack Bali",
+      "drinks for villa party Bali",
+      "beer box delivery Canggu",
+      "party ice delivery Bali",
+      "Seminyak party drinks",
+      "group drinks delivery Bali",
+    ],
+    datePublished: "2026-12-29",
+    dateModified: "2026-12-29",
+    readingMinutes: 6,
+    heroImage: cdnImage("photo-1519671482749-fd09be7ccebf"),
+    heroAlt: "A table of cold drinks for a villa gathering in Bali",
+    sections: [
+      {
+        paragraphs: [
+          "Party drinks delivery Bali is a box query. Singles are for the first night. A villa Saturday wants a Bintang box, mixer cans, ice that does not vanish in an hour, and someone who answers WhatsApp.",
+          "MadeBrings is not Boogaloo bar catering. We are a family shop in Abianbase. Use this page as the pack list. Use the homepage as the booking chat.",
+        ],
+        link: {
+          href: "/",
+          label: "Book the party pack on the money page",
+        },
+      },
+      {
+        heading: "A villa party pack from the listed shelf",
+        paragraphs: [
+          "Scale by headcount. These are the SKUs groups actually finish. Spirit bottles are unlisted — ask Made if you already have a duty-free bottle and only need mixers.",
+        ],
+        list: [
+          "Bintang box — Rp 595.000 listed",
+          "Smirnoff Ice box — Rp 675.000 listed",
+          "Mixer can box — Rp 200.000 listed",
+          "4kg ice bag — Rp 25.000 listed (order two or more)",
+          "3-day ice box — Rp 150.000 listed",
+          "Aqua 24 × 600ml — Rp 65.000 listed",
+        ],
+        link: {
+          href: "/shop",
+          label: "Browse boxes on the shop",
+        },
+      },
+      {
+        heading: "How to order for tonight",
+        paragraphs: [
+          "Chat in the morning. Send the villa pin, the boxes, ice, and cash or transfer. We confirm what is actually in the shop. Evening parties in Canggu or Seminyak should not wait until 7pm. 21+ only.",
+        ],
+        link: {
+          href: "/blog/villa-fridge-restock-bali",
+          label: "Smaller first-night restock list",
+        },
+      },
+    ],
+  },
+
 ];
 
 export function getCommercialPosts() {
