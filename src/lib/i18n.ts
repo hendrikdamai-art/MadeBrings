@@ -150,7 +150,7 @@ const en = {
   blogIndexKicker: "From Abianbase",
   blogIndexTitle: "Delivery guides & notes",
   blogIndexBody:
-    "Commercial pages for alcohol delivery in Canggu, where to buy beer, Bintang boxes, beer prices, Seminyak, Kuta, Ubud, and ice — plus slower notes on holidays, guides, and arak. Chat first to confirm your order.",
+    "Commercial pages for alcohol delivery in Canggu, Tanah Lot, party packs, esky rental, beer prices, and ice — plus slower notes on holidays, guides, and arak. Chat first to confirm your order.",
   articleBook: "Book alcohol delivery",
   articlePrices: "Listed prices for this order",
   articleIncluded: "What this order includes",
@@ -327,7 +327,7 @@ const id: { [K in keyof typeof en]: string } = {
   blogIndexKicker: "Dari Abianbase",
   blogIndexTitle: "Panduan antar & catatan",
   blogIndexBody:
-    "Halaman komersial untuk antar alkohol di Canggu, di mana beli bir, dus Bintang, harga bir, Seminyak, Kuta, Ubud, dan es — plus catatan liburan, pemandu, dan arak. Chat dulu untuk konfirmasi pesanan.",
+    "Halaman komersial untuk antar alkohol di Canggu, Tanah Lot, paket pesta, sewa esky, harga bir, dan es — plus catatan liburan, pemandu, dan arak. Chat dulu untuk konfirmasi pesanan.",
   articleBook: "Pesan antar alkohol",
   articlePrices: "Harga tertera untuk pesanan ini",
   articleIncluded: "Yang termasuk pesanan ini",
